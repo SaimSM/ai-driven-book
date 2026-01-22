@@ -31,7 +31,16 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **Lean UI Dependencies**: Are we using only shadcn/ui & Tailwind?
+- [ ] **Modern, Responsive Design**: Is the design mobile-first with glassmorphism/gradient elements?
+- [ ] **Content as Data**: Is book content managed via MDX?
+- [ ] **User-Centric Theming**: Does the feature support dark/light modes?
+- [ ] **Performance First**: Does the feature meet the <1.5s FCP goal? Are there specific performance tests?
+- [ ] **Universal Accessibility**: Is the feature 100% accessible (ARIA, keyboard nav)?
+- [ ] **TypeScript Strict Mode**: Is the code using TypeScript strict mode?
+- [ ] **Reusable Components**: Are new components designed for reusability?
+- [ ] **Bundle Size**: Does the feature adhere to the <150KB bundle size constraint?
+- [ ] **Deployment**: Is the feature compatible with Vercel deployment?
 
 ## Project Structure
 

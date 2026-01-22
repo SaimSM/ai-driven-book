@@ -1,55 +1,57 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: 0.0.0 -> 1.0.0
+- List of modified principles: N/A (Initial creation)
+- Added sections: Core Principles, Standards, Constraints, Governance
+- Removed sections: N/A
+- Templates requiring updates:
+  - ⚠ pending .specify/templates/plan-template.md
+  - ⚠ pending .specify/templates/spec-template.md
+  - ⚠ pending .specify/templates/tasks-template.md
+- Follow-up TODOs: None
+-->
+
+# Constitution for AI-Native Driven Development – Premium Book Website (Next.js 15 + Tailwind + MDX)
+
+This document outlines the guiding principles, standards, and constraints for this project. All development must adhere to this constitution.
+
+## Governance
+
+- **Constitution Version**: 1.0.0
+- **Ratification Date**: 2026-01-22
+- **Last Amended Date**: 2026-01-22
+- **Amendment Process**: Changes to this constitution require a pull request and approval from the project lead.
+- **Versioning**: This constitution follows semantic versioning.
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Principle 1: Lean UI Dependencies
+Zero external UI libraries except shadcn/ui & Tailwind. This ensures a consistent and lightweight design system, minimizing dependency conflicts and bundle size.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Principle 2: Modern, Responsive Design
+Mobile-first, glassmorphism + gradient design. The UI must be visually appealing and fully responsive across all modern devices.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Principle 3: Content as Data
+MDX for all book content (easy future updates). This decouples content from presentation and allows for dynamic, component-driven articles.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Principle 4: User-Centric Theming
+Dark/Light mode toggle. Respect user preferences for reading environments.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Principle 5: Performance First
+Lightning fast (<1.5s First Contentful Paint). Performance is a critical feature and must be optimized at every step.
 
-### [PRINCIPLE_6_NAME]
+### Principle 6: Universal Accessibility
+100% accessible (ARIA + keyboard nav). The application must be usable by everyone, regardless of ability.
 
+## Standards
 
-[PRINCIPLE__DESCRIPTION]
+- **TypeScript Strict Mode**: All code must be written in TypeScript with `strict` mode enabled.
+- **Reusable Components**: All components must be designed for reusability.
+- **Content Organization**: Chapter content must be located in `/content/chapters/`.
+- **Bundle Size**: Total bundle size must be less than 150KB (without images).
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Constraints
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
-
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
-
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+- **Page Limit**: 4 pages only: Home, Book, About, Contact.
+- **Content Structure**: The book will consist of 5 chapters with 2 topics each.
+- **Deployment**: The project will be deployed on Vercel (free tier).
