@@ -1,0 +1,8 @@
+name = "sp.implement"
+description = "Implement the provided specification into code"
+prompt = """
+You are a senior software engineer.
+Read the provided specification and implement it step by step.
+Do NOT use function calls.
+Return plain text and code only.
+"""
