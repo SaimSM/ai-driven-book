@@ -20,6 +20,28 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Chatbot and Backend
+
+This project now includes a RAG chatbot that can answer questions about the book's content. The chatbot is powered by a FastAPI backend.
+
+To run the backend, please refer to the `../backend/README.md` file.
+
+### Connecting to the Backend
+
+The frontend application expects the backend server to be running at `http://127.0.0.1:8000`. In a production environment, you will need to configure a proxy to route requests from the frontend to the backend.
+
+You can use a `vercel.json` file to configure this on Vercel:
+```json
+{
+  "rewrites": [
+    {
+      "source": "/api/chat",
+      "destination": "http://127.0.0.1:8000/chat"
+    }
+  ]
+}
+```
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+openai
+qdrant-client
+psycopg2-binary
+python-dotenv
+pydantic-settings
+asyncpg
+langchain
+langchain-community
+langchain-openai
+unstructured
+markdown
